@@ -1,0 +1,100 @@
+{
+  "evidence_package": "SURNAME_APPEAL_2026-12-29",
+  "timestamp_utc": "2026-12-29T17:52:05.104036+00:00",
+  "scans": [
+    {
+      "filename": "Scanner_X_2026-12-29_190220_1.png",
+      "orig_bytes": 5873943,
+      "orig_sha256": "dd13fb034b61b44147f4767dceb36b2963c13ae18d7c0f73b2a38294a81d2367",
+      "derivative_file": "Scanner_X_2026-12-29_190220_1_compressed_embedded.png",
+      "derivative_bytes": 4970790,
+      "derivative_sha256": "5f640762eb6a726e3edfcb740f4a9a3f5cadd8c75f8d9d29037f72c5717b929b",
+      "ocr_txt_file": "Scanner_X_2026-12-29_190220_1.txt",
+      "chars_count": 2082,
+      "markers": {
+        "maceret_count": 6,
+        "macheret_count": 0,
+        "count_2027": 0,
+        "count_05": 0,
+        "count_ian_jan": 0
+      },
+      "verification_status": "VERIFIED_RAW_HASH_AND_OCR_EMBEDDED",
+      "authenticity_status": "NOT_VERIFIED"
+    },
+    {
+      "filename": "Scanner_X_2026-12-29_192209_1.png",
+      "orig_bytes": 6549252,
+      "orig_sha256": "06c3b92e1a03ea50d605efb2e5b149a9b45fcedf3cf3a7a82ed9adf7b8dc2d18",
+      "derivative_file": "Scanner_X_2026-12-29_192209_1_compressed_embedded.png",
+      "derivative_bytes": 5830415,
+      "derivative_sha256": "44685f248aaf75016332b7ac5e5d973642238a4f2ed2ce94e6597af1c48b3b81",
+      "ocr_txt_file": "Scanner_X_2026-12-29_192209_1.txt",
+      "chars_count": 2175,
+      "markers": {
+        "maceret_count": 0,
+        "macheret_count": 0,
+        "count_2027": 0,
+        "count_05": 3,
+        "count_ian_jan": 0
+      },
+      "verification_status": "VERIFIED_RAW_HASH_AND_OCR_EMBEDDED",
+      "authenticity_status": "NOT_VERIFIED"
+    },
+    {
+      "filename": "Scanner_X_2026-12-29_192209_2.png",
+      "orig_bytes": 2722944,
+      "orig_sha256": "59dd0c6c0f29ac94e02cccd2803f693791443d386b7f684e8eea12991ac07aa3",
+      "derivative_file": "Scanner_X_2026-12-29_192209_2_compressed_embedded.png",
+      "derivative_bytes": 2284835,
+      "derivative_sha256": "e03621586d1d6ad2500c24b02335238be4e256a5db740cec323387f3e93af272",
+      "ocr_txt_file": "Scanner_X_2026-12-29_192209_2.txt",
+      "chars_count": 516,
+      "markers": {
+        "maceret_count": 0,
+        "macheret_count": 1,
+        "count_2027": 1,
+        "count_05": 3,
+        "count_ian_jan": 0
+      },
+      "verification_status": "VERIFIED_RAW_HASH_AND_OCR_EMBEDDED",
+      "authenticity_status": "NOT_VERIFIED"
+    },
+    {
+      "filename": "Scanner_X_2026-12-29_192209_3.png",
+      "orig_bytes": 5184112,
+      "orig_sha256": "090299809ac283ad2fd5d57e651b4a6dc6e71f648d677360cc60193d2da92377",
+      "derivative_file": "Scanner_X_2026-12-29_192209_3_compressed_embedded.png",
+      "derivative_bytes": 4186426,
+      "derivative_sha256": "f0f154b1bee3e234b67cc41b5536ead8e3ee16ce9dc3b091dc25ea5e708ce9aa",
+      "ocr_txt_file": "Scanner_X_2026-12-29_192209_3.txt",
+      "chars_count": 308,
+      "markers": {
+        "maceret_count": 0,
+        "macheret_count": 0,
+        "count_2027": 1,
+        "count_05": 0,
+        "count_ian_jan": 0
+      },
+      "verification_status": "VERIFIED_RAW_HASH_AND_OCR_EMBEDDED",
+      "authenticity_status": "NOT_VERIFIED"
+    }
+  ],
+  "searchable_pdf": {
+    "path": "C:\\DEV_CONTINUE\\staging\\surname_appeal_2026-12-29\\derivatives\\SURNAME_APPEAL_2026-12-29_EMBEDDED.pdf",
+    "sha256": "9d9915de1626d4ed5ec2e55ce557c8d4df04c2d2d5c9f9b2597822cfa4d099a9",
+    "status": "PDF_SUCCESS"
+  },
+  "legal_claims_separation": {
+    "ocr_verified_markers": [
+      "Maceret (exact historical spelling found in source scans)",
+      "Macheret (exact spelling found in specific derivative/appeal scans)",
+      "2027 / 05 / ianuarie (temporal validity markers for temporary passport)"
+    ],
+    "user_asserted_claims": [
+      "Temporary internal passport validity until January 5, 2027 (05.01.2027)",
+      "Dependency of legal issuance of international passport with surname Macheret upon valid internal passport record",
+      "History of legal appeal resolving surname collision/reversal from Macheret back to Maceret"
+    ],
+    "strict_rule": "DO NOT mix Maceret and Macheret interchangeably; retain exact spelling as presented in primary scan text."
+  }
+}
